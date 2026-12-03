@@ -1,97 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DealForge — Forge Profitable Deals That Print Money</title>
-  <meta name="description" content="Analyze flips, rentals, betting edges, and hustle deals in seconds. Get clear numbers, invest/pass signals, and empire-building tools. Built for operators who move fast.">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            forge: {
-              950: '#0a0a0c',
-              900: '#111114',
-              800: '#1a1a1f',
-              accent: '#22c55e',
-              danger: '#ef4444'
-            }
-          }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DealForge — Know If a Deal Works Before You Buy</title>
+<meta name="description" content="Analyze flips, rentals, and deals in seconds. Get cash flow, ROI, DSCR, and a clear invest or pass signal. No spreadsheets.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        forge: {
+          950: '#09090b',
+          900: '#111113',
+          800: '#18181b',
+          accent: '#22c55e',
+          accent2: '#4ade80'
         }
       }
     }
-  </script>
-  <style>
-    .gradient-text {
-      background: linear-gradient(135deg, #22c55e 0%, #4ade80 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    .focus-ring:focus-visible {
-      outline: 2px solid #22c55e;
-      outline-offset: 2px;
-    }
-  </style>
+  }
+}
+</script>
+<style>
+  body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .gradient-text {
+    background: linear-gradient(135deg, #22c55e, #86efac);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  input:focus, button:focus-visible {
+    outline: 2px solid #22c55e;
+    outline-offset: 2px;
+  }
+</style>
 </head>
 <body class="bg-forge-950 text-zinc-100 antialiased">
-  <!-- Nav -->
-  <header class="border-b border-zinc-800/50 sticky top-0 bg-forge-950/80 backdrop-blur z-50">
-    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between" aria-label="Main navigation">
+  <header class="border-b border-zinc-800/60 sticky top-0 bg-forge-950/90 backdrop-blur z-50">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
       <div class="flex items-center gap-2">
-        <div class="w-8 h-8 bg-forge-accent rounded-lg flex items-center justify-center font-bold text-black text-sm" aria-hidden="true">DF</div>
+        <div class="w-8 h-8 bg-forge-accent rounded-lg flex items-center justify-center font-bold text-black text-sm">DF</div>
         <span class="font-semibold text-lg tracking-tight">DealForge</span>
       </div>
       <div class="hidden md:flex items-center gap-8 text-sm text-zinc-400">
-        <a href="#how" class="hover:text-white transition focus-ring">How it works</a>
-        <a href="#calc" class="hover:text-white transition focus-ring">Calculator</a>
-        <a href="#tools" class="hover:text-white transition focus-ring">Tools</a>
-        <a href="#pricing" class="hover:text-white transition focus-ring">Pricing</a>
+        <a href="#calc" class="hover:text-white transition">Calculator</a>
+        <a href="#how" class="hover:text-white transition">How it works</a>
+        <a href="#types" class="hover:text-white transition">Deal types</a>
       </div>
-      <a href="#cta" class="bg-white text-black px-5 py-2 rounded-xl text-sm font-semibold hover:bg-zinc-100 transition focus-ring">Start Free</a>
+      <a href="#calc" class="bg-white text-black px-5 py-2 rounded-xl text-sm font-semibold hover:bg-zinc-100 transition">Start Free</a>
     </nav>
   </header>
 
-  <!-- Hero -->
-  <section class="max-w-6xl mx-auto px-6 pt-20 pb-16 text-center">
-    <div class="inline-flex items-center gap-2 bg-forge-800 px-4 py-1.5 rounded-full text-xs font-medium mb-8 border border-zinc-800">
-      <span class="w-2 h-2 bg-forge-accent rounded-full animate-pulse" aria-hidden="true"></span>
-      Built for hustlers who close
+  <section class="max-w-6xl mx-auto px-6 pt-20 pb-12 text-center">
+    <div class="inline-flex items-center gap-2 bg-forge-800 border border-zinc-800 px-4 py-1.5 rounded-full text-xs mb-8">
+      <span class="w-1.5 h-1.5 bg-forge-accent rounded-full"></span>
+      Built for operators who close
     </div>
-    <h1 class="text-5xl md:text-7xl font-bold tracking-tighter leading-[0.95] mb-6">
-      Forge better deals.<br>
-      <span class="gradient-text">Print money.</span>
+    <h1 class="text-5xl md:text-7xl font-bold tracking-tighter leading-[0.92] mb-6">
+      Know if a deal<br>actually works<br><span class="gradient-text">before you buy.</span>
     </h1>
-    <p class="text-xl text-zinc-400 max-w-2xl mx-auto mb-10 leading-relaxed">
-      Drop any property, flip, betting edge, or opportunity. Get instant cash flow, ROI, DSCR, edge scores, and a clear invest or pass signal. No spreadsheets. No guessing. No soft limits.
+    <p class="text-xl text-zinc-400 max-w-2xl mx-auto mb-10">
+      Enter numbers. Get profit, cash flow, DSCR, and a clear invest or pass. No spreadsheets. No guessing.
     </p>
-    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-      <a href="#calc" class="bg-forge-accent text-black px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-green-400 transition w-full sm:w-auto focus-ring">
-        Try the Free Calculator
-      </a>
-      <a href="#how" class="border border-zinc-700 px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-zinc-900 transition w-full sm:w-auto focus-ring">
-        See how it works
-      </a>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#calc" class="bg-forge-accent text-black px-10 py-4 rounded-2xl font-semibold text-lg hover:bg-green-400 transition">Analyze a Deal Free</a>
+      <a href="#how" class="border border-zinc-700 px-10 py-4 rounded-2xl font-semibold text-lg hover:bg-zinc-900 transition">See how it works</a>
     </div>
-    <p class="text-xs text-zinc-500 mt-4">No credit card • Instant results • Works on mobile</p>
+    <p class="text-xs text-zinc-500 mt-4">No credit card • Results in seconds</p>
   </section>
 
-  <!-- Stats -->
-  <section class="max-w-6xl mx-auto px-6 pb-20" aria-label="Key stats">
+  <section class="max-w-6xl mx-auto px-6 pb-16">
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
       <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6 text-center">
         <div class="text-3xl font-bold text-forge-accent">12s</div>
-        <div class="text-sm text-zinc-400 mt-1">Average analysis time</div>
+        <div class="text-sm text-zinc-400 mt-1">Avg analysis</div>
       </div>
       <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6 text-center">
         <div class="text-3xl font-bold text-forge-accent">15+</div>
-        <div class="text-sm text-zinc-400 mt-1">Key metrics per deal</div>
+        <div class="text-sm text-zinc-400 mt-1">Metrics</div>
       </div>
       <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6 text-center">
-        <div class="text-3xl font-bold text-forge-accent">4.9★</div>
-        <div class="text-sm text-zinc-400 mt-1">User rating</div>
+        <div class="text-3xl font-bold text-forge-accent">4</div>
+        <div class="text-sm text-zinc-400 mt-1">Deal types</div>
       </div>
       <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6 text-center">
         <div class="text-3xl font-bold text-forge-accent">$0</div>
@@ -100,159 +92,216 @@
     </div>
   </section>
 
-  <!-- Calculator -->
-  <section id="calc" class="max-w-6xl mx-auto px-6 py-20 border-t border-zinc-800/50">
-    <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Quick Flip Calculator</h2>
-    <p class="text-zinc-400 text-center mb-12 max-w-lg mx-auto">See your numbers in seconds. No login needed. Adjust and watch the edge appear.</p>
+  <section id="calc" class="max-w-6xl mx-auto px-6 py-16 border-t border-zinc-800/50">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-3">Quick Deal Calculator</h2>
+    <p class="text-zinc-400 text-center mb-8 max-w-lg mx-auto">Flip or rental. Adjust numbers. See the edge immediately.</p>
+
+    <div class="flex justify-center mb-8">
+      <div class="bg-forge-800 rounded-xl p-1 inline-flex">
+        <button id="tabFlip" class="px-6 py-2 rounded-lg text-sm font-medium bg-forge-accent text-black">Flip</button>
+        <button id="tabRental" class="px-6 py-2 rounded-lg text-sm font-medium text-zinc-400 hover:text-white">Rental</button>
+      </div>
+    </div>
+
     <div class="max-w-2xl mx-auto bg-forge-900 border border-zinc-800 rounded-3xl p-8">
-      <form id="calcForm" class="space-y-6">
-        <div class="grid md:grid-cols-2 gap-6">
+      <div id="flipForm">
+        <div class="grid md:grid-cols-2 gap-5">
           <div>
-            <label class="block text-sm text-zinc-400 mb-2" for="purchase">Purchase Price</label>
-            <input type="number" id="purchase" value="150000" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-forge-accent focus-ring" aria-describedby="purchase-help">
-            <p id="purchase-help" class="sr-only">Enter the purchase price of the property</p>
+            <label class="block text-sm text-zinc-400 mb-1.5">Purchase Price</label>
+            <input type="number" id="purchase" value="150000" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white">
           </div>
           <div>
-            <label class="block text-sm text-zinc-400 mb-2" for="rehab">Rehab Cost</label>
-            <input type="number" id="rehab" value="35000" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-forge-accent focus-ring">
+            <label class="block text-sm text-zinc-400 mb-1.5">Rehab Cost</label>
+            <input type="number" id="rehab" value="35000" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white">
           </div>
           <div>
-            <label class="block text-sm text-zinc-400 mb-2" for="arv">After Repair Value (ARV)</label>
-            <input type="number" id="arv" value="250000" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-forge-accent focus-ring">
+            <label class="block text-sm text-zinc-400 mb-1.5">After Repair Value</label>
+            <input type="number" id="arv" value="250000" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white">
           </div>
           <div>
-            <label class="block text-sm text-zinc-400 mb-2" for="holding">Holding & Costs</label>
-            <input type="number" id="holding" value="8000" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-forge-accent focus-ring">
+            <label class="block text-sm text-zinc-400 mb-1.5">Holding & Closing</label>
+            <input type="number" id="holding" value="8000" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white">
           </div>
         </div>
-        <button type="button" id="calcBtn" class="w-full bg-forge-accent text-black py-4 rounded-2xl font-semibold text-lg hover:bg-green-400 transition focus-ring">Calculate Profit</button>
-      </form>
-      <div id="results" class="mt-8 grid grid-cols-2 gap-4 hidden" aria-live="polite">
-        <div class="bg-forge-800 rounded-2xl p-4 text-center">
-          <div class="text-sm text-zinc-400">Estimated Profit</div>
-          <div id="profit" class="text-2xl font-bold text-forge-accent">$0</div>
+        <button id="calcFlip" class="w-full mt-6 bg-forge-accent text-black py-4 rounded-2xl font-semibold text-lg hover:bg-green-400 transition">Calculate Flip</button>
+        <div id="flipResults" class="mt-8 grid grid-cols-2 gap-4 hidden">
+          <div class="bg-forge-800 rounded-2xl p-4 text-center">
+            <div class="text-sm text-zinc-400">Estimated Profit</div>
+            <div id="profit" class="text-2xl font-bold text-forge-accent">$0</div>
+          </div>
+          <div class="bg-forge-800 rounded-2xl p-4 text-center">
+            <div class="text-sm text-zinc-400">Profit Margin</div>
+            <div id="margin" class="text-2xl font-bold text-forge-accent">0%</div>
+          </div>
+          <div class="bg-forge-800 rounded-2xl p-4 text-center col-span-2">
+            <div class="text-sm text-zinc-400">Max Offer (70% Rule)</div>
+            <div id="maxOffer" class="text-2xl font-bold text-forge-accent">$0</div>
+          </div>
         </div>
-        <div class="bg-forge-800 rounded-2xl p-4 text-center">
-          <div class="text-sm text-zinc-400">Profit Margin</div>
-          <div id="margin" class="text-2xl font-bold text-forge-accent">0%</div>
+      </div>
+
+      <div id="rentalForm" class="hidden">
+        <div class="grid md:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-sm text-zinc-400 mb-1.5">Purchase Price</label>
+            <input type="number" id="rPurchase" value="200000" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white">
+          </div>
+          <div>
+            <label class="block text-sm text-zinc-400 mb-1.5">Monthly Rent</label>
+            <input type="number" id="rent" value="1800" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white">
+          </div>
+          <div>
+            <label class="block text-sm text-zinc-400 mb-1.5">Monthly Expenses</label>
+            <input type="number" id="expenses" value="450" min="0" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white">
+          </div>
+          <div>
+            <label class="block text-sm text-zinc-400 mb-1.5">Down Payment %</label>
+            <input type="number" id="down" value="20" min="0" max="100" class="w-full bg-forge-800 border border-zinc-700 rounded-xl px-4 py-3 text-white">
+          </div>
         </div>
-        <div class="bg-forge-800 rounded-2xl p-4 text-center col-span-2">
-          <div class="text-sm text-zinc-400">Max Offer (70% Rule)</div>
-          <div id="maxOffer" class="text-2xl font-bold text-forge-accent">$0</div>
+        <button id="calcRental" class="w-full mt-6 bg-forge-accent text-black py-4 rounded-2xl font-semibold text-lg hover:bg-green-400 transition">Calculate Rental</button>
+        <div id="rentalResults" class="mt-8 grid grid-cols-2 gap-4 hidden">
+          <div class="bg-forge-800 rounded-2xl p-4 text-center">
+            <div class="text-sm text-zinc-400">Monthly Cash Flow</div>
+            <div id="cashflow" class="text-2xl font-bold text-forge-accent">$0</div>
+          </div>
+          <div class="bg-forge-800 rounded-2xl p-4 text-center">
+            <div class="text-sm text-zinc-400">Cash-on-Cash</div>
+            <div id="coc" class="text-2xl font-bold text-forge-accent">0%</div>
+          </div>
+          <div class="bg-forge-800 rounded-2xl p-4 text-center col-span-2">
+            <div class="text-sm text-zinc-400">Estimated Cap Rate</div>
+            <div id="cap" class="text-2xl font-bold text-forge-accent">0%</div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- How it works -->
-  <section id="how" class="max-w-6xl mx-auto px-6 py-20 border-t border-zinc-800/50">
-    <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">How it works</h2>
-    <p class="text-zinc-400 text-center mb-12 max-w-lg mx-auto">Three steps. Real numbers. Clear decision. No soft limits on the analysis.</p>
+  <section id="how" class="max-w-6xl mx-auto px-6 py-16 border-t border-zinc-800/50">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">How it works</h2>
     <div class="grid md:grid-cols-3 gap-6">
       <div class="bg-forge-900 border border-zinc-800 rounded-3xl p-8">
         <div class="text-forge-accent font-mono text-sm mb-4">01</div>
         <h3 class="text-xl font-semibold mb-3">Enter the numbers</h3>
-        <p class="text-zinc-400">Purchase price, rehab, rent, ARV, or betting odds. Takes under a minute. Or paste listing details.</p>
+        <p class="text-zinc-400">Purchase, rehab, rent, or expenses. Takes under a minute.</p>
       </div>
       <div class="bg-forge-900 border border-zinc-800 rounded-3xl p-8">
         <div class="text-forge-accent font-mono text-sm mb-4">02</div>
         <h3 class="text-xl font-semibold mb-3">Get the full picture</h3>
-        <p class="text-zinc-400">Cash flow, cash-on-cash, DSCR, cap rate, IRR, edge scores, break-even, and downside scenarios.</p>
+        <p class="text-zinc-400">Profit, cash flow, DSCR, cap rate, and downside scenarios.</p>
       </div>
       <div class="bg-forge-900 border border-zinc-800 rounded-3xl p-8">
         <div class="text-forge-accent font-mono text-sm mb-4">03</div>
         <h3 class="text-xl font-semibold mb-3">Decide with confidence</h3>
-        <p class="text-zinc-400">Clear invest / pass score plus the exact assumptions that make or break the deal. Act or walk.</p>
+        <p class="text-zinc-400">Clear invest or pass. Plus the assumptions that drive it.</p>
       </div>
     </div>
   </section>
 
-  <!-- Tools / Deal types -->
-  <section id="tools" class="max-w-6xl mx-auto px-6 py-20 border-t border-zinc-800/50">
-    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Built for the deals you actually do</h2>
-    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-      <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6 hover:border-forge-accent/50 transition">
+  <section id="types" class="max-w-6xl mx-auto px-6 py-16 border-t border-zinc-800/50">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Built for the deals you do</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6">
         <h3 class="font-semibold text-lg mb-2">Fix & Flip</h3>
-        <p class="text-zinc-400 text-sm">ARV, rehab, holding costs, profit margin, max offer, and 70% rule.</p>
+        <p class="text-zinc-400 text-sm">ARV, rehab, holding, profit margin, and 70% rule max offer.</p>
       </div>
-      <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6 hover:border-forge-accent/50 transition">
+      <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6">
         <h3 class="font-semibold text-lg mb-2">Rentals</h3>
         <p class="text-zinc-400 text-sm">Cash flow, cash-on-cash, DSCR, and long-term projections.</p>
       </div>
-      <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6 hover:border-forge-accent/50 transition">
-        <h3 class="font-semibold text-lg mb-2">Betting Edges</h3>
-        <p class="text-zinc-400 text-sm">+EV identification, line shopping, bankroll management, and recovery protocols.</p>
+      <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6">
+        <h3 class="font-semibold text-lg mb-2">Business Acquisitions</h3>
+        <p class="text-zinc-400 text-sm">SDE, multiples, and hybrid real-estate-plus-ops deals.</p>
       </div>
-      <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6 hover:border-forge-accent/50 transition">
-        <h3 class="font-semibold text-lg mb-2">Content & Empire</h3>
-        <p class="text-zinc-400 text-sm">Hustle tracking, affiliate funnels, and Downriver empire building tools.</p>
+      <div class="bg-forge-900 border border-zinc-800 rounded-2xl p-6">
+        <h3 class="font-semibold text-lg mb-2">Ground-Up</h3>
+        <p class="text-zinc-400 text-sm">Development cost, timeline, and exit scenarios.</p>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials -->
-  <section class="max-w-6xl mx-auto px-6 py-20 border-t border-zinc-800/50" aria-label="Testimonials">
-    <h2 class="text-3xl font-bold text-center mb-12">Hustlers who stopped guessing</h2>
+  <section class="max-w-6xl mx-auto px-6 py-16 border-t border-zinc-800/50">
+    <h2 class="text-3xl font-bold text-center mb-12">Operators who stopped guessing</h2>
     <div class="grid md:grid-cols-2 gap-6">
       <blockquote class="bg-forge-900 border border-zinc-800 rounded-3xl p-8">
-        <p class="text-lg italic mb-4">"Ran a flip through DealForge in two minutes. Saw the real numbers and walked. Saved me from a bad deal that looked good on paper."</p>
-        <footer class="text-sm text-zinc-400">— Marcus, Downriver flipper</footer>
+        <p class="text-lg italic mb-4">"Ran the numbers in two minutes. Saw the real margin and walked. Saved a bad deal that looked fine on paper."</p>
+        <footer class="text-sm text-zinc-400">— Marcus, flipper</footer>
       </blockquote>
       <blockquote class="bg-forge-900 border border-zinc-800 rounded-3xl p-8">
-        <p class="text-lg italic mb-4">"Finally a tool that shows me cash-on-cash and the break-even without building another spreadsheet. Using it on every property and edge now."</p>
-        <footer class="text-sm text-zinc-400">— Rachel, rental & betting operator</footer>
+        <p class="text-lg italic mb-4">"Cash flow and cash-on-cash without building another spreadsheet. Using it on every property now."</p>
+        <footer class="text-sm text-zinc-400">— Rachel, rental operator</footer>
       </blockquote>
     </div>
   </section>
 
-  <!-- Pricing / CTA -->
-  <section id="pricing" class="max-w-6xl mx-auto px-6 py-20 border-t border-zinc-800/50">
+  <section class="max-w-4xl mx-auto px-6 py-20">
     <div class="bg-forge-900 border border-zinc-800 rounded-3xl p-12 text-center">
-      <h2 class="text-3xl md:text-4xl font-bold mb-4">Start forging better deals today</h2>
-      <p class="text-zinc-400 mb-8 max-w-lg mx-auto">Free forever for core analysis. Upgrade when you want saved deals, team sharing, advanced scenarios, and full empire tools.</p>
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4" id="cta">
-        <a href="#" class="bg-forge-accent text-black px-10 py-4 rounded-2xl font-semibold text-lg hover:bg-green-400 transition focus-ring">
-          Analyze Your First Deal Free
-        </a>
-      </div>
-      <p class="text-xs text-zinc-500 mt-6">No credit card required • Cancel anytime on paid plans</p>
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Stop guessing. Start knowing.</h2>
+      <p class="text-zinc-400 mb-8">Run your next deal through DealForge. Free. Fast. Clear.</p>
+      <a href="#calc" class="inline-block bg-forge-accent text-black px-10 py-4 rounded-2xl font-semibold text-lg hover:bg-green-400 transition">Analyze a Deal Free →</a>
+      <p class="text-xs text-zinc-500 mt-4">No credit card required</p>
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="border-t border-zinc-800/50 py-12">
-    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-zinc-500">
-      <div class="flex items-center gap-2">
-        <div class="w-6 h-6 bg-forge-accent rounded flex items-center justify-center font-bold text-black text-xs" aria-hidden="true">DF</div>
-        <span>DealForge</span>
-      </div>
-      <div>Built for hustlers who move. Downriver grit.</div>
-      <div>© 2026 DealForge</div>
-    </div>
+  <footer class="border-t border-zinc-800/50 py-10 text-center text-sm text-zinc-500">
+    <div class="max-w-6xl mx-auto px-6">DealForge — Numbers first. Decisions second.</div>
   </footer>
 
   <script>
-    document.getElementById('calcBtn').addEventListener('click', function() {
-      const purchase = parseFloat(document.getElementById('purchase').value) || 0;
-      const rehab = parseFloat(document.getElementById('rehab').value) || 0;
-      const arv = parseFloat(document.getElementById('arv').value) || 0;
-      const holding = parseFloat(document.getElementById('holding').value) || 0;
-      
-      if (purchase < 0 || rehab < 0 || arv < 0 || holding < 0) {
-        alert('All values must be positive.');
-        return;
-      }
-      
-      const totalCost = purchase + rehab + holding;
-      const profit = arv - totalCost;
-      const margin = arv > 0 ? ((profit / arv) * 100).toFixed(1) : 0;
-      const maxOffer = Math.round(arv * 0.7 - rehab - holding);
-      
+    const tabFlip = document.getElementById('tabFlip');
+    const tabRental = document.getElementById('tabRental');
+    const flipForm = document.getElementById('flipForm');
+    const rentalForm = document.getElementById('rentalForm');
+
+    tabFlip.onclick = () => {
+      tabFlip.className = 'px-6 py-2 rounded-lg text-sm font-medium bg-forge-accent text-black';
+      tabRental.className = 'px-6 py-2 rounded-lg text-sm font-medium text-zinc-400 hover:text-white';
+      flipForm.classList.remove('hidden');
+      rentalForm.classList.add('hidden');
+    };
+    tabRental.onclick = () => {
+      tabRental.className = 'px-6 py-2 rounded-lg text-sm font-medium bg-forge-accent text-black';
+      tabFlip.className = 'px-6 py-2 rounded-lg text-sm font-medium text-zinc-400 hover:text-white';
+      rentalForm.classList.remove('hidden');
+      flipForm.classList.add('hidden');
+    };
+
+    document.getElementById('calcFlip').onclick = () => {
+      const p = +document.getElementById('purchase').value || 0;
+      const r = +document.getElementById('rehab').value || 0;
+      const a = +document.getElementById('arv').value || 0;
+      const h = +document.getElementById('holding').value || 0;
+      const total = p + r + h;
+      const profit = a - total;
+      const margin = a > 0 ? ((profit / a) * 100).toFixed(1) : 0;
+      const maxOffer = Math.round(a * 0.7 - r - h);
       document.getElementById('profit').textContent = '$' + Math.round(profit).toLocaleString();
       document.getElementById('margin').textContent = margin + '%';
       document.getElementById('maxOffer').textContent = '$' + maxOffer.toLocaleString();
-      document.getElementById('results').classList.remove('hidden');
-    });
+      document.getElementById('flipResults').classList.remove('hidden');
+    };
+
+    document.getElementById('calcRental').onclick = () => {
+      const price = +document.getElementById('rPurchase').value || 0;
+      const rent = +document.getElementById('rent').value || 0;
+      const exp = +document.getElementById('expenses').value || 0;
+      const downPct = (+document.getElementById('down').value || 20) / 100;
+      const down = price * downPct;
+      const loan = price - down;
+      const monthlyRate = 0.065 / 12;
+      const n = 360;
+      const pi = loan > 0 ? (loan * monthlyRate * Math.pow(1+monthlyRate, n)) / (Math.pow(1+monthlyRate, n) - 1) : 0;
+      const cashflow = rent - exp - pi;
+      const annualCF = cashflow * 12;
+      const coc = down > 0 ? ((annualCF / down) * 100).toFixed(1) : 0;
+      const noi = (rent - exp) * 12;
+      const cap = price > 0 ? ((noi / price) * 100).toFixed(1) : 0;
+      document.getElementById('cashflow').textContent = '$' + Math.round(cashflow).toLocaleString();
+      document.getElementById('coc').textContent = coc + '%';
+      document.getElementById('cap').textContent = cap + '%';
+      document.getElementById('rentalResults').classList.remove('hidden');
+    };
   </script>
 </body>
 </html>
